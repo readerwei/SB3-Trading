@@ -1,0 +1,7 @@
+stable-baselines3[extra]
+gym
+pandas
+numpy
+talib
+alpaca-trade-api
+python-dotenv
